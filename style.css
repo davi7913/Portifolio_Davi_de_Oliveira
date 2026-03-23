@@ -1,0 +1,114 @@
+/* RESET BÁSICO */
+
+body {
+
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+}
+
+
+/* MENU */
+
+header {
+
+    background-color: #333;
+    position: fixed;
+    width: 100%;
+
+}
+
+
+nav ul {
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+nav ul li {
+
+    display: inline-block;
+
+}
+
+
+nav ul li a {
+
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+
+}
+
+
+nav ul li a:hover {
+
+    background-color: #555;
+
+}
+
+
+/* SEÇÕES */
+
+section {
+
+    padding: 80px 20px;
+    min-height: 100vh;
+
+}
+
+
+/* CORES DIFERENTES */
+
+#sobre {
+
+    background-color: #f2f2f2;
+
+}
+
+
+#formacao {
+
+    background-color: #e6e6e6;
+
+}
+
+
+#portfolio {
+
+    background-color: #d9d9d9;
+
+}
+
+
+#contato {
+
+    background-color: #cccccc;
+
+}
+
+
+/* FORMULÁRIO */
+
+input,
+textarea {
+
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+
+}
+
+
+button {
+
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+
+}
